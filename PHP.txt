@@ -1,0 +1,20 @@
+1. echo vs print?
+    echo: 1.can take multiple arguements
+          2. Slightly faster than print
+          3.  Returns nothing
+          e.g : echo "Hello ", "world!";
+    print:
+          1. Can take only one argument
+          2. Returns 1, so it can be used in expressions
+          e.g: $x = print("Hello");
+
+
+2. Array?
+    3 kinds of array :
+        1. index array: 
+        2. associative array: 
+          {
+            "name": "Alex",
+            "age": 25
+          }
+        3. Multi-Dimensional Array
